@@ -1,6 +1,54 @@
 {
- "updated": "2026-11-30T11:30:11.769638+00:00",
+ "updated": "2026-12-01T01:55:21.473129+00:00",
  "items": [
+  {
+   "title": "複数のパスワードリセット通知を検知したことを契機に調査 ～ テリロジーサービスウェアの「CloudTriage」に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html",
+   "date": "2026-11-30T23:05:11+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "みずほ銀行の一部顧客情報が漏えい ～ プレイド提供の「KARTE」に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html",
+   "date": "2026-11-30T23:05:10+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "SBCメディカルグループに不正アクセス、顧客の情報を不正取得",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56939.html",
+   "date": "2026-11-30T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「リサーチパネル」に不正アクセス、退会者含む会員情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html",
+   "date": "2026-11-30T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "通販サイトに不正アクセス、個人情報流出のおそれ - 六花亭",
+   "link": "https://www.security-next.com/193155",
+   "date": "2026-11-30T13:32:30+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "通販サイトのアドレス帳情報が外部流出 - 大丸松坂屋",
+   "link": "https://www.security-next.com/193488",
+   "date": "2026-11-30T13:08:06+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "「ピックゴー」、顧客やドライバーの個人情報が流出か",
+   "link": "https://www.security-next.com/193492",
+   "date": "2026-11-30T06:35:55+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "15件のMS 365アカウントに不正アクセス - 内閣府",
+   "link": "https://www.security-next.com/193490",
+   "date": "2026-11-30T04:19:58+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ～ GoQSystem に不正アクセス",
    "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56931.html",
@@ -12,54 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html",
    "date": "2026-11-29T23:05:14+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "JAXAの地球観測データ公開系情報システムに不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56929.html",
-   "date": "2026-11-29T23:05:12+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「NEC応援経済圏構築プラットフォーム」に不正アクセス、「いしかわのWa!」利用者の個人情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html",
-   "date": "2026-11-29T23:05:10+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "レゴランド・ジャパン年間パスポート購入者の個人情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56927.html",
-   "date": "2026-11-29T23:05:07+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "PwC Japan グループの運営委託先に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56926.html",
-   "date": "2026-11-29T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "化粧品ブランド「akyrise」ECサイトに不正アクセス、会員情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html",
-   "date": "2026-11-29T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "NGINX の重大脆弱性「NGINX2Root」への「GMOサイバー攻撃ネットde診断 ASM」の対応を公開",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56923.html",
-   "date": "2026-11-29T23:00:06+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "化粧品通販サイトに不正アクセス - 個人情報流出の可能性",
-   "link": "https://www.security-next.com/193310",
-   "date": "2026-11-27T14:05:36+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "契約者向けマイページに不正アクセス、個人情報が流出 - 東京海上ダイレクト",
-   "link": "https://www.security-next.com/193168",
-   "date": "2026-11-27T13:56:19+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
