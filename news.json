@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T01:55:21.473129+00:00",
+ "updated": "2026-12-01T19:10:43.926728+00:00",
  "items": [
+  {
+   "title": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン",
+   "link": "https://www.security-next.com/193576",
+   "date": "2026-12-01T13:59:44+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "個人情報を含む行政文書ファイルが所在不明 - 厚労省",
+   "link": "https://www.security-next.com/193571",
+   "date": "2026-12-01T13:35:57+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "三井ショッピングパークアプリで会員情報が流出",
+   "link": "https://www.security-next.com/193159",
+   "date": "2026-12-01T12:36:02+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
+   "link": "https://www.security-next.com/193565",
+   "date": "2026-12-01T12:26:50+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "複数のパスワードリセット通知を検知したことを契機に調査 ～ テリロジーサービスウェアの「CloudTriage」に不正アクセス",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html",
@@ -36,30 +60,6 @@
    "link": "https://www.security-next.com/193488",
    "date": "2026-11-30T13:08:06+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "「ピックゴー」、顧客やドライバーの個人情報が流出か",
-   "link": "https://www.security-next.com/193492",
-   "date": "2026-11-30T06:35:55+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "15件のMS 365アカウントに不正アクセス - 内閣府",
-   "link": "https://www.security-next.com/193490",
-   "date": "2026-11-30T04:19:58+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ～ GoQSystem に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56931.html",
-   "date": "2026-11-29T23:05:17+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "京王電鉄にランサムウェア攻撃、マイナンバーやクレジットカード情報を含む個人情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html",
-   "date": "2026-11-29T23:05:14+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
