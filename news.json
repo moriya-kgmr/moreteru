@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-01T19:10:43.926728+00:00",
+ "updated": "2026-12-02T15:36:41.825407+00:00",
  "items": [
+  {
+   "title": "漢検ウェブサービスにサイバー攻撃 - 複数サービスを停止",
+   "link": "https://www.security-next.com/193641",
+   "date": "2026-12-02T11:24:18+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "業務システムや予約システムに不正アクセス - インドアゴルフスクール",
+   "link": "https://www.security-next.com/192749",
+   "date": "2026-12-02T10:59:35+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」不正アクセスで延べ約120万件流出の可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html",
+   "date": "2026-12-01T23:05:11+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
+   "date": "2026-12-01T23:05:08+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "三菱UFJ eスマート証券がメンテナンス作業中に実際の取引と異なる「約定通知」「失効通知」を誤送信",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html",
+   "date": "2026-12-01T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
+   "date": "2026-12-01T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン",
    "link": "https://www.security-next.com/193576",
@@ -23,42 +59,6 @@
    "title": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
    "link": "https://www.security-next.com/193565",
    "date": "2026-12-01T12:26:50+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "複数のパスワードリセット通知を検知したことを契機に調査 ～ テリロジーサービスウェアの「CloudTriage」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html",
-   "date": "2026-11-30T23:05:11+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "みずほ銀行の一部顧客情報が漏えい ～ プレイド提供の「KARTE」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html",
-   "date": "2026-11-30T23:05:10+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "SBCメディカルグループに不正アクセス、顧客の情報を不正取得",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56939.html",
-   "date": "2026-11-30T23:05:07+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「リサーチパネル」に不正アクセス、退会者含む会員情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html",
-   "date": "2026-11-30T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "通販サイトに不正アクセス、個人情報流出のおそれ - 六花亭",
-   "link": "https://www.security-next.com/193155",
-   "date": "2026-11-30T13:32:30+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "通販サイトのアドレス帳情報が外部流出 - 大丸松坂屋",
-   "link": "https://www.security-next.com/193488",
-   "date": "2026-11-30T13:08:06+00:00",
    "source": "Security NEXT"
   }
  ]
