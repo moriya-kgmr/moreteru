@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-02T15:36:41.825407+00:00",
+ "updated": "2026-12-03T18:07:59.399078+00:00",
  "items": [
   {
-   "title": "漢検ウェブサービスにサイバー攻撃 - 複数サービスを停止",
-   "link": "https://www.security-next.com/193641",
-   "date": "2026-12-02T11:24:18+00:00",
+   "title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
+   "link": "https://www.security-next.com/193696",
+   "date": "2026-12-03T13:23:57+00:00",
    "source": "Security NEXT"
   },
   {
-   "title": "業務システムや予約システムに不正アクセス - インドアゴルフスクール",
-   "link": "https://www.security-next.com/192749",
-   "date": "2026-12-02T10:59:35+00:00",
+   "title": "不正アクセスで受託業務の個人情報が流出 - プレステージ関連会社",
+   "link": "https://www.security-next.com/192755",
+   "date": "2026-12-03T11:32:05+00:00",
    "source": "Security NEXT"
   },
   {
-   "title": "同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」不正アクセスで延べ約120万件流出の可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html",
-   "date": "2026-12-01T23:05:11+00:00",
+   "title": "就職支援サイトで個人情報が閲覧可能に - 福井県",
+   "link": "https://www.security-next.com/193495",
+   "date": "2026-12-03T08:50:31+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "「109シネマズ」で個人情報流出か - チケット販売にも影響",
+   "link": "https://www.security-next.com/193709",
+   "date": "2026-12-03T02:19:59+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘",
+   "link": "https://www.security-next.com/193679",
+   "date": "2026-12-03T00:24:53+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "Dynabook「保守パック Web」に不正アクセス、契約企業など約23万件の担当者情報・パスワードが漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html",
+   "date": "2026-12-02T23:05:10+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
-   "date": "2026-12-01T23:05:08+00:00",
+   "title": "「エコ・アクション・ポイント」に不正アクセス、最大9.8万人の会員情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html",
+   "date": "2026-12-02T23:05:06+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "三菱UFJ eスマート証券がメンテナンス作業中に実際の取引と異なる「約定通知」「失効通知」を誤送信",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html",
-   "date": "2026-12-01T23:05:05+00:00",
+   "title": "USEN NETWORKSでメール誤送信、顧客情報を含むファイルを添付（リンク送信）",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html",
+   "date": "2026-12-02T23:05:02+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
-   "date": "2026-12-01T23:05:02+00:00",
+   "title": "大塚商会「たよれーる HENNGE One メールセキュリティ」提供開始、PPAP対策や誤送信対策を備え情報漏えいリスクを低減",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/03/56951.html",
+   "date": "2026-12-02T23:00:03+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン",
-   "link": "https://www.security-next.com/193576",
-   "date": "2026-12-01T13:59:44+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "個人情報を含む行政文書ファイルが所在不明 - 厚労省",
-   "link": "https://www.security-next.com/193571",
-   "date": "2026-12-01T13:35:57+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "三井ショッピングパークアプリで会員情報が流出",
-   "link": "https://www.security-next.com/193159",
-   "date": "2026-12-01T12:36:02+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
-   "link": "https://www.security-next.com/193565",
-   "date": "2026-12-01T12:26:50+00:00",
+   "title": "映像素材の受渡システムが侵害、個人情報流出か - MBS",
+   "link": "https://www.security-next.com/193632",
+   "date": "2026-12-02T13:41:16+00:00",
    "source": "Security NEXT"
   }
  ]
