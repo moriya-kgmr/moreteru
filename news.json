@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T09:39:05.052953+00:00",
+ "updated": "2026-12-04T19:01:36.062200+00:00",
  "items": [
+  {
+   "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
+   "link": "https://www.security-next.com/193449",
+   "date": "2026-12-04T14:54:53+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
+   "link": "https://www.security-next.com/193707",
+   "date": "2026-12-04T13:32:22+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
+   "link": "https://www.security-next.com/193636",
+   "date": "2026-12-04T13:20:54+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
+   "link": "https://www.security-next.com/193768",
+   "date": "2026-12-04T12:36:10+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html",
@@ -35,30 +59,6 @@
    "title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
    "link": "https://www.security-next.com/193696",
    "date": "2026-12-03T13:23:57+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "不正アクセスで受託業務の個人情報が流出 - プレステージ関連会社",
-   "link": "https://www.security-next.com/192755",
-   "date": "2026-12-03T11:32:05+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "就職支援サイトで個人情報が閲覧可能に - 福井県",
-   "link": "https://www.security-next.com/193495",
-   "date": "2026-12-03T08:50:31+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「109シネマズ」で個人情報流出か - チケット販売にも影響",
-   "link": "https://www.security-next.com/193709",
-   "date": "2026-12-03T02:19:59+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘",
-   "link": "https://www.security-next.com/193679",
-   "date": "2026-12-03T00:24:53+00:00",
    "source": "Security NEXT"
   }
  ]
