@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-06T17:50:52.232202+00:00",
+ "updated": "2026-12-07T00:10:35.424050+00:00",
  "items": [
+  {
+   "title": "ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html",
+   "date": "2026-12-06T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "IIJ「ISP向けMailSaaSソリューション」に不正アクセス、最大13事業者のメールアドレス・パスワードが漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html",
+   "date": "2026-12-06T23:05:11+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ビューカード会員サイト「VIEW’s NET」に不正アクセス、4,838件の個人情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html",
+   "date": "2026-12-06T23:05:09+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "チャットでの問い合わせ受付を停止 ～ ヤマトホールディングスで利用するチャットサービスに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html",
+   "date": "2026-12-06T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "12/10・11開催「SamuraiDX 2026 冬」にHENNGEの石川祐樹氏が登壇 ～ DXを止めない不正アクセス対策とID管理を",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56976.html",
+   "date": "2026-12-06T23:00:02+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
    "link": "https://www.security-next.com/193449",
@@ -30,36 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html",
    "date": "2026-12-03T23:05:14+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "日本アムウェイ会員向けサイト「amwaylive」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/04/56974.html",
-   "date": "2026-12-03T23:05:11+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "共立美容外科ホームページに不正アクセス、問い合わせ・予約フォームから連絡した2,736名の個人情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/04/56973.html",
-   "date": "2026-12-03T23:05:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "NECネッツエスアイ委託先が運用する「SpeeCAN RAIDEN」への不正アクセス、漏えい調査・安全確認経て宮崎県国富町で再開へ",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/04/56972.html",
-   "date": "2026-12-03T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "U.S.M.Hの買い物アプリ「Scan＆Go ignica」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/04/56971.html",
-   "date": "2026-12-03T23:05:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
-   "link": "https://www.security-next.com/193696",
-   "date": "2026-12-03T13:23:57+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
