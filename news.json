@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-07T21:49:32.576280+00:00",
+ "updated": "2026-12-08T07:39:52.055729+00:00",
  "items": [
+  {
+   "title": "ランサム攻撃受け体制強化、YCC情報システムが「AI SOC」導入",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56992.html",
+   "date": "2026-12-07T23:10:03+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html",
+   "date": "2026-12-07T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "文部科学省の政府調達情報システムを構成するサーバに不正アクセス、データベース内の情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56990.html",
+   "date": "2026-12-07T23:05:10+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
+   "date": "2026-12-07T23:05:08+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "エーエフシー運営のECサイトに不正アクセス、30万2,580名の顧客情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56988.html",
+   "date": "2026-12-07T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「KARTE」への不正アクセス、最大約374万件の「ニューバランス公式オンラインストア」会員情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56987.html",
+   "date": "2026-12-07T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "共育推進事業サイトで個人情報流出の可能性 - 厚労省",
    "link": "https://www.security-next.com/193759",
@@ -24,42 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html",
    "date": "2026-12-06T23:05:13+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "IIJ「ISP向けMailSaaSソリューション」に不正アクセス、最大13事業者のメールアドレス・パスワードが漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html",
-   "date": "2026-12-06T23:05:11+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ビューカード会員サイト「VIEW’s NET」に不正アクセス、4,838件の個人情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html",
-   "date": "2026-12-06T23:05:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "チャットでの問い合わせ受付を停止 ～ ヤマトホールディングスで利用するチャットサービスに不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html",
-   "date": "2026-12-06T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "12/10・11開催「SamuraiDX 2026 冬」にHENNGEの石川祐樹氏が登壇 ～ DXを止めない不正アクセス対策とID管理を",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56976.html",
-   "date": "2026-12-06T23:00:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
-   "link": "https://www.security-next.com/193449",
-   "date": "2026-12-04T14:54:53+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
-   "link": "https://www.security-next.com/193707",
-   "date": "2026-12-04T13:32:22+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
