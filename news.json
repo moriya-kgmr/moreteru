@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-08T07:39:52.055729+00:00",
+ "updated": "2026-12-08T20:22:15.423077+00:00",
  "items": [
+  {
+   "title": "個人情報含むHDDが所在不明、緊急点検で判明 - 都水道局",
+   "link": "https://www.security-next.com/193899",
+   "date": "2026-12-08T13:33:46+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省",
+   "link": "https://www.security-next.com/193894",
+   "date": "2026-12-08T13:27:05+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "顧客向けページに大量アクセス、個人情報が流出 - 富国生命",
+   "link": "https://www.security-next.com/193892",
+   "date": "2026-12-08T01:37:31+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "ランサム攻撃受け体制強化、YCC情報システムが「AI SOC」導入",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56992.html",
@@ -42,24 +60,6 @@
    "link": "https://www.security-next.com/193759",
    "date": "2026-12-07T12:55:39+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "ランサム被害で音声放送システムが一時停止 - 甲賀市",
-   "link": "https://www.security-next.com/193816",
-   "date": "2026-12-07T08:58:17+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "通販サイトで個人情報流出か、メールの不正配信も - オートバックス",
-   "link": "https://www.security-next.com/193813",
-   "date": "2026-12-07T06:43:22+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html",
-   "date": "2026-12-06T23:05:13+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
