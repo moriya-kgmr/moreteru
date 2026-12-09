@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T05:40:14.361365+00:00",
+ "updated": "2026-12-09T20:48:51.811727+00:00",
  "items": [
+  {
+   "title": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
+   "link": "https://www.security-next.com/193234",
+   "date": "2026-12-09T13:02:36+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "商品取寄システムに不正アクセス、個人情報が流出 - ダイソー",
+   "link": "https://www.security-next.com/193808",
+   "date": "2026-12-09T12:19:20+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "AI 攻撃基盤が消防・救急システムに不正アクセスし出動情報取得 ほか [Scan PREMIUM Monthly Executive Summary 2026年10月度]",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/09/57003.html",
@@ -47,18 +59,6 @@
    "title": "「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html",
    "date": "2026-12-07T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "文部科学省の政府調達情報システムを構成するサーバに不正アクセス、データベース内の情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56990.html",
-   "date": "2026-12-07T23:05:10+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
-   "date": "2026-12-07T23:05:08+00:00",
    "source": "ScanNetSecurity"
   }
  ]
