@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-09T20:48:51.811727+00:00",
+ "updated": "2026-12-10T09:31:33.303758+00:00",
  "items": [
+  {
+   "title": "「富岳」不正アクセス 原因は脆弱性ではなく設定の組み合わせ",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
+   "date": "2026-12-09T23:05:19+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "日刊スポーツ新聞制作システムに障害 ランサムウェア被害の疑い",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
+   "date": "2026-12-09T23:05:15+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57009.html",
+   "date": "2026-12-09T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "資産形成情報メディア「MINKABU」への不正アクセス、資産状況に応じた悪用の恐れも",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
+   "date": "2026-12-09T23:05:10+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "IT人材・案件のマッチングサービス「アサインナビ」でプログラム不具合、個人情報が第三者に取得された可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57007.html",
+   "date": "2026-12-09T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "アールビーズ「RUNNET」に不正アクセス、最大1万4,097名の会員情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html",
+   "date": "2026-12-09T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "物語コーポレーションのシステムに不正アクセス、複数のフォームで集計された顧客と従業員の個人情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
+   "date": "2026-12-09T23:05:03+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
    "link": "https://www.security-next.com/193234",
@@ -17,48 +59,6 @@
    "title": "AI 攻撃基盤が消防・救急システムに不正アクセスし出動情報取得 ほか [Scan PREMIUM Monthly Executive Summary 2026年10月度]",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/09/57003.html",
    "date": "2026-12-08T23:15:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "沖縄総合事務局が利用する Microsoft365 に不正アクセス、6万8,091件のメールに含まれていた個人情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/09/56998.html",
-   "date": "2026-12-08T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "メディカルノートに不正アクセス、すべてのサービスを一時停止",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/09/56997.html",
-   "date": "2026-12-08T23:05:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "個人情報含むHDDが所在不明、緊急点検で判明 - 都水道局",
-   "link": "https://www.security-next.com/193899",
-   "date": "2026-12-08T13:33:46+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省",
-   "link": "https://www.security-next.com/193894",
-   "date": "2026-12-08T13:27:05+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "顧客向けページに大量アクセス、個人情報が流出 - 富国生命",
-   "link": "https://www.security-next.com/193892",
-   "date": "2026-12-08T01:37:31+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "ランサム攻撃受け体制強化、YCC情報システムが「AI SOC」導入",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56992.html",
-   "date": "2026-12-07T23:10:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html",
-   "date": "2026-12-07T23:05:13+00:00",
    "source": "ScanNetSecurity"
   }
  ]
