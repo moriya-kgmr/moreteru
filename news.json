@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-10T09:31:33.303758+00:00",
+ "updated": "2026-12-11T03:22:57.790915+00:00",
  "items": [
+  {
+   "title": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57020.html",
+   "date": "2026-12-10T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "MDM、デジタルサイネージに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html",
+   "date": "2026-12-10T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ZOZOシステムに不正アクセス、開発環境のシステムの脆弱性を悪用",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57018.html",
+   "date": "2026-12-10T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "看護部の問い合わせフォームで個人情報が流出 - 広南病院",
+   "link": "https://www.security-next.com/193164",
+   "date": "2026-12-10T11:29:19+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "ウェブサイトで顧客の個人情報が流出 - モンベル",
+   "link": "https://www.security-next.com/194002",
+   "date": "2026-12-10T01:44:35+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "「富岳」不正アクセス 原因は脆弱性ではなく設定の組み合わせ",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
@@ -29,36 +59,6 @@
    "title": "IT人材・案件のマッチングサービス「アサインナビ」でプログラム不具合、個人情報が第三者に取得された可能性",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57007.html",
    "date": "2026-12-09T23:05:07+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "アールビーズ「RUNNET」に不正アクセス、最大1万4,097名の会員情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html",
-   "date": "2026-12-09T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "物語コーポレーションのシステムに不正アクセス、複数のフォームで集計された顧客と従業員の個人情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
-   "date": "2026-12-09T23:05:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
-   "link": "https://www.security-next.com/193234",
-   "date": "2026-12-09T13:02:36+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "商品取寄システムに不正アクセス、個人情報が流出 - ダイソー",
-   "link": "https://www.security-next.com/193808",
-   "date": "2026-12-09T12:19:20+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "AI 攻撃基盤が消防・救急システムに不正アクセスし出動情報取得 ほか [Scan PREMIUM Monthly Executive Summary 2026年10月度]",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/09/57003.html",
-   "date": "2026-12-08T23:15:02+00:00",
    "source": "ScanNetSecurity"
   }
  ]
