@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T03:22:57.790915+00:00",
+ "updated": "2026-12-11T20:48:19.707262+00:00",
  "items": [
+  {
+   "title": "信用情報センターで個人情報流出の可能性 - 全銀協",
+   "link": "https://www.security-next.com/194095",
+   "date": "2026-12-11T13:18:19+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
+   "link": "https://www.security-next.com/194064",
+   "date": "2026-12-11T11:13:10+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57020.html",
@@ -8,7 +20,7 @@
    "source": "ScanNetSecurity"
   },
   {
-   "title": "MDM、デジタルサイネージに不正アクセス",
+   "title": "アイ・エス・ビーが提供するMDMやデジタルサイネージに不正アクセス",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html",
    "date": "2026-12-10T23:05:05+00:00",
    "source": "ScanNetSecurity"
@@ -47,18 +59,6 @@
    "title": "発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57009.html",
    "date": "2026-12-09T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "資産形成情報メディア「MINKABU」への不正アクセス、資産状況に応じた悪用の恐れも",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
-   "date": "2026-12-09T23:05:10+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "IT人材・案件のマッチングサービス「アサインナビ」でプログラム不具合、個人情報が第三者に取得された可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57007.html",
-   "date": "2026-12-09T23:05:07+00:00",
    "source": "ScanNetSecurity"
   }
  ]
