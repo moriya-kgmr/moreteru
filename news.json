@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-13T17:31:41.633163+00:00",
+ "updated": "2026-12-14T07:49:03.365495+00:00",
  "items": [
   {
-   "title": "信用情報センターで個人情報流出の可能性 - 全銀協",
-   "link": "https://www.security-next.com/194095",
-   "date": "2026-12-11T13:18:19+00:00",
+   "title": "東芝テック製複合機に原稿が漏洩するおそれ - 初期設定から変更を",
+   "link": "https://www.security-next.com/194128",
+   "date": "2026-12-14T01:00:51+00:00",
    "source": "Security NEXT"
   },
   {
-   "title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
-   "link": "https://www.security-next.com/194064",
-   "date": "2026-12-11T11:13:10+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57020.html",
-   "date": "2026-12-10T23:05:07+00:00",
+   "title": "イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html",
+   "date": "2026-12-13T23:10:02+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "アイ・エス・ビーが提供するMDMやデジタルサイネージに不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html",
-   "date": "2026-12-10T23:05:05+00:00",
+   "title": "楽天証券の情報漏えい、検証環境で「未加工の本番データ」を規定違反で利用 WAFの設定不備と重なり侵入許す",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html",
+   "date": "2026-12-13T23:05:17+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "ZOZOシステムに不正アクセス、開発環境のシステムの脆弱性を悪用",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/11/57018.html",
-   "date": "2026-12-10T23:05:02+00:00",
+   "title": "西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html",
+   "date": "2026-12-13T23:05:15+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "看護部の問い合わせフォームで個人情報が流出 - 広南病院",
-   "link": "https://www.security-next.com/193164",
-   "date": "2026-12-10T11:29:19+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "ウェブサイトで顧客の個人情報が流出 - モンベル",
-   "link": "https://www.security-next.com/194002",
-   "date": "2026-12-10T01:44:35+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「富岳」不正アクセス 原因は脆弱性ではなく設定の組み合わせ",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
-   "date": "2026-12-09T23:05:19+00:00",
+   "title": "PASMOがカードからAndroidへの移行機能を停止 ～ 西武「SEIBU PRINCE CLUB」会員情報漏えいを受け",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html",
+   "date": "2026-12-13T23:05:14+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "日刊スポーツ新聞制作システムに障害 ランサムウェア被害の疑い",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
-   "date": "2026-12-09T23:05:15+00:00",
+   "title": "「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html",
+   "date": "2026-12-13T23:05:13+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/10/57009.html",
-   "date": "2026-12-09T23:05:13+00:00",
+   "title": "関西のデジタル乗車券「スルッとQRtto」基盤に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html",
+   "date": "2026-12-13T23:05:09+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1,200名の情報漏えい懸念",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html",
+   "date": "2026-12-13T23:05:06+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ビックカメラの一部システムに不正アクセス、配送に関する情報と取引先情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html",
+   "date": "2026-12-13T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "GMOサイバー攻撃ネットde診断 ASMに「資産のラベリング」「自動トリアージ」機能追加",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57025.html",
+   "date": "2026-12-13T23:00:03+00:00",
    "source": "ScanNetSecurity"
   }
  ]
