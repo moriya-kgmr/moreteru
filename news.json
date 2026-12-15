@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-14T07:49:03.365495+00:00",
+ "updated": "2026-12-15T05:00:19.235384+00:00",
  "items": [
+  {
+   "title": "国内の情報漏えい11月末で約6億6600万件 前年通年の約13.4倍 ～ ＭＭ総研調査",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57054.html",
+   "date": "2026-12-14T23:10:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "VPN脆弱性とフィッシング等で取得された認証情報悪用 ～ 武蔵野大学へのランサムウェア攻撃",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html",
+   "date": "2026-12-14T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "シンガポール・チャンギ空港で乗客170万人分のパスポート情報が流出するハッキング被害。フライトには影響なし",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57051.html",
+   "date": "2026-12-14T23:05:11+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "GitHubが5月の社内リポジトリ流出の最終報告、VS Code拡張機能で社員のトークンを盗んでリポジトリ約4300件複製",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57050.html",
+   "date": "2026-12-14T23:05:09+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57049.html",
+   "date": "2026-12-14T23:05:08+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「食べログ」開発・検証環境に不正アクセス、氏名やメールなど約8.5万件が漏えいのおそれ",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html",
+   "date": "2026-12-14T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "太陽光発電遠隔監視サービス「エコめがね」に不正アクセス、調査過程でデジタルギフトコードの大量交換も判明",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57046.html",
+   "date": "2026-12-14T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
+   "link": "https://www.security-next.com/194161",
+   "date": "2026-12-14T14:38:22+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出",
+   "link": "https://www.security-next.com/194015",
+   "date": "2026-12-14T02:24:20+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "東芝テック製複合機に原稿が漏洩するおそれ - 初期設定から変更を",
    "link": "https://www.security-next.com/194128",
    "date": "2026-12-14T01:00:51+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html",
-   "date": "2026-12-13T23:10:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "楽天証券の情報漏えい、検証環境で「未加工の本番データ」を規定違反で利用 WAFの設定不備と重なり侵入許す",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html",
-   "date": "2026-12-13T23:05:17+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html",
-   "date": "2026-12-13T23:05:15+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "PASMOがカードからAndroidへの移行機能を停止 ～ 西武「SEIBU PRINCE CLUB」会員情報漏えいを受け",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html",
-   "date": "2026-12-13T23:05:14+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html",
-   "date": "2026-12-13T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "関西のデジタル乗車券「スルッとQRtto」基盤に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html",
-   "date": "2026-12-13T23:05:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1,200名の情報漏えい懸念",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html",
-   "date": "2026-12-13T23:05:06+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ビックカメラの一部システムに不正アクセス、配送に関する情報と取引先情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html",
-   "date": "2026-12-13T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "GMOサイバー攻撃ネットde診断 ASMに「資産のラベリング」「自動トリアージ」機能追加",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/14/57025.html",
-   "date": "2026-12-13T23:00:03+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
