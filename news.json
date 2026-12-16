@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-15T05:00:19.235384+00:00",
+ "updated": "2026-12-16T01:06:35.040970+00:00",
  "items": [
+  {
+   "title": "レコード通販ショップ「FreestyleOnline」に不正アクセス、ブログやメールマガジン配信用プログラムの脆弱性を悪用",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57071.html",
+   "date": "2026-12-15T23:10:09+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "タワーレコード オンラインに不正アクセス、会員情報約1,100万件が流出",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html",
+   "date": "2026-12-15T23:10:08+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "漏えい公表55件の最多侵入口はWeb脆弱性だが企業の懸念では6位 ～ MM総研調査",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57068.html",
+   "date": "2026-12-15T23:10:03+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "NTTデータ「ローンデジタルプラットフォーム」に不正アクセス、京都銀行顧客の本人確認書類画像データが漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57067.html",
+   "date": "2026-12-15T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "安楽亭が運用するシステムに不正アクセス、約56万件の個人情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57066.html",
+   "date": "2026-12-15T23:05:10+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ミズノ・ミズノスポーツサービス運営施設で利用している「BIZ MANAGER」に不正アクセス、合計80施設の会員情報漏えいの可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57065.html",
+   "date": "2026-12-15T23:05:06+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ECサイト「ビールの縁側」に不正アクセス、決済未完了分含む14名のカード情報漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57064.html",
+   "date": "2026-12-15T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「GMOサイバー攻撃ネットde診断 ASM」に AI による資産ラベリングと自動トリアージ機能追加",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/16/57063.html",
+   "date": "2026-12-15T23:00:23+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
+   "link": "https://www.security-next.com/194244",
+   "date": "2026-12-15T14:05:03+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "国内の情報漏えい11月末で約6億6600万件 前年通年の約13.4倍 ～ ＭＭ総研調査",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57054.html",
    "date": "2026-12-14T23:10:02+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "VPN脆弱性とフィッシング等で取得された認証情報悪用 ～ 武蔵野大学へのランサムウェア攻撃",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html",
-   "date": "2026-12-14T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "シンガポール・チャンギ空港で乗客170万人分のパスポート情報が流出するハッキング被害。フライトには影響なし",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57051.html",
-   "date": "2026-12-14T23:05:11+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "GitHubが5月の社内リポジトリ流出の最終報告、VS Code拡張機能で社員のトークンを盗んでリポジトリ約4300件複製",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57050.html",
-   "date": "2026-12-14T23:05:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57049.html",
-   "date": "2026-12-14T23:05:08+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「食べログ」開発・検証環境に不正アクセス、氏名やメールなど約8.5万件が漏えいのおそれ",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html",
-   "date": "2026-12-14T23:05:07+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "太陽光発電遠隔監視サービス「エコめがね」に不正アクセス、調査過程でデジタルギフトコードの大量交換も判明",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/15/57046.html",
-   "date": "2026-12-14T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
-   "link": "https://www.security-next.com/194161",
-   "date": "2026-12-14T14:38:22+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出",
-   "link": "https://www.security-next.com/194015",
-   "date": "2026-12-14T02:24:20+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "東芝テック製複合機に原稿が漏洩するおそれ - 初期設定から変更を",
-   "link": "https://www.security-next.com/194128",
-   "date": "2026-12-14T01:00:51+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
