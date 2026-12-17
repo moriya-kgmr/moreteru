@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T16:30:24.587302+00:00",
+ "updated": "2026-12-17T21:11:07.273072+00:00",
  "items": [
+  {
+   "title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
+   "link": "https://www.security-next.com/194213",
+   "date": "2026-12-17T13:31:32+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "委託先が個人情報を再委託先へ提供 - 協会けんぽ",
+   "link": "https://www.security-next.com/194349",
+   "date": "2026-12-17T11:55:13+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を",
    "link": "https://www.security-next.com/194356",
@@ -48,18 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57076.html",
    "date": "2026-12-16T23:05:06+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "試験申込・受験システムに不正アクセス、ログインID・パスワードを改ざんし不正ログイン",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html",
-   "date": "2026-12-16T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出",
-   "link": "https://www.security-next.com/194275",
-   "date": "2026-12-16T14:37:57+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
