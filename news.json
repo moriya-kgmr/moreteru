@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:30:50.325265+00:00",
+ "updated": "2026-12-18T06:32:06.140248+00:00",
  "items": [
   {
    "title": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい",
@@ -26,6 +26,24 @@
    "source": "ScanNetSecurity"
   },
   {
+   "title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
+   "link": "https://www.security-next.com/194213",
+   "date": "2026-12-17T13:31:32+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "委託先が個人情報を再委託先へ提供 - 協会けんぽ",
+   "link": "https://www.security-next.com/194349",
+   "date": "2026-12-17T11:55:13+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を",
+   "link": "https://www.security-next.com/194356",
+   "date": "2026-12-17T04:29:36+00:00",
+   "source": "Security NEXT"
+  },
+  {
    "title": "教えて杉浦さん ～ 日本ハッカー協会 杉浦隆幸に聞く 1,000万件級漏えいが止まらない理由",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57087.html",
    "date": "2026-12-16T23:15:04+00:00",
@@ -41,24 +59,6 @@
    "title": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html",
    "date": "2026-12-16T23:05:18+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「アララメッセージ」への不正アクセス、サーバに存在したSQLインジェクションの脆弱性を悪用",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57079.html",
-   "date": "2026-12-16T23:05:14+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html",
-   "date": "2026-12-16T23:05:11+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57077.html",
-   "date": "2026-12-16T23:05:08+00:00",
    "source": "ScanNetSecurity"
   }
  ]
