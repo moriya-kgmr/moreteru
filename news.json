@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-20T21:31:30.670121+00:00",
+ "updated": "2026-12-21T01:13:54.348068+00:00",
  "items": [
+  {
+   "title": "月額利用料の10％減額を調整 ～ 不正アクセスによるSpeeCAN RAIDEN停止",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57112.html",
+   "date": "2026-12-20T23:05:18+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "1Passwordの自動入力メニューから情報漏えいの恐れ メールアドレス保護には設定変更が必要",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57111.html",
+   "date": "2026-12-20T23:05:15+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "大阪ガスのシステムに不正アクセス、一部のサービスを停止",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57110.html",
+   "date": "2026-12-20T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "スカラコミュニケーションズ提供のアンケートフォームシステム「i-entry」に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57109.html",
+   "date": "2026-12-20T23:05:10+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ECサイト「PAL CLOSET」に不正アクセス、約960万件の会員情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57108.html",
+   "date": "2026-12-20T23:05:08+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "チケット販売サービス「カンフェティ」に不正アクセス、全会員の情報流出の可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57107.html",
+   "date": "2026-12-20T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "チャットプラス社へ不正アクセス、エレコムの顧客情報最大約11万件漏えいの可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57106.html",
+   "date": "2026-12-20T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ドコモ「5G SA」3度の障害は「サイバー攻撃ではない」 原因は交換機バグ2件と誤判断",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57102.html",
+   "date": "2026-12-20T23:00:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57100.html",
+   "date": "2026-12-20T23:00:09+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "「コナミスタイル」、登録者や配送先が流出した可能性",
    "link": "https://www.security-next.com/194414",
    "date": "2026-12-18T13:58:35+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "サービス申込システムから本人確認書類が流出 - 北陸電力G会社",
-   "link": "https://www.security-next.com/194020",
-   "date": "2026-12-18T12:53:29+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html",
-   "date": "2026-12-17T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html",
-   "date": "2026-12-17T23:05:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "東京都建設局第六建設事務所で事業に関する問い合わせの回答を誤送信",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/18/57094.html",
-   "date": "2026-12-17T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html",
-   "date": "2026-12-17T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
-   "link": "https://www.security-next.com/194213",
-   "date": "2026-12-17T13:31:32+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "委託先が個人情報を再委託先へ提供 - 協会けんぽ",
-   "link": "https://www.security-next.com/194349",
-   "date": "2026-12-17T11:55:13+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を",
-   "link": "https://www.security-next.com/194356",
-   "date": "2026-12-17T04:29:36+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "教えて杉浦さん ～ 日本ハッカー協会 杉浦隆幸に聞く 1,000万件級漏えいが止まらない理由",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/17/57087.html",
-   "date": "2026-12-16T23:15:04+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
