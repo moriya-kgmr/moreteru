@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-21T16:53:07.537894+00:00",
+ "updated": "2026-12-21T23:33:34.825151+00:00",
  "items": [
+  {
+   "title": "「NemesIIS」を悪用した攻撃、トレンドマイクロ 法人向けパートナーポータル登録者情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57125.html",
+   "date": "2026-12-21T23:05:21+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "東建コーポレーションにランサムウェア攻撃、決算発表を延期",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57124.html",
+   "date": "2026-12-21T23:05:19+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "JETRO「お客様情報の登録・確認・変更ページ」不正アクセス、16,215人分の個人情報を不正閲覧した形跡",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57123.html",
+   "date": "2026-12-21T23:05:17+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "カカクコムの開発・検証環境に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html",
+   "date": "2026-12-21T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "アフィリエイトサービス「afb」に不正アクセス、トラッキングや成果計測等の主要機能への影響は確認されず",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57121.html",
+   "date": "2026-12-21T23:05:08+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "新潟県運営の婚活マッチングシステム「ハートマッチにいがた」に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57120.html",
+   "date": "2026-12-21T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「フコク生命お客さまマイページ」に不正アクセス、新たに預り金残高の漏えいが判明",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57119.html",
+   "date": "2026-12-21T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ",
+   "link": "https://www.security-next.com/194208",
+   "date": "2026-12-21T11:46:53+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "月額利用料の10％減額を調整 ～ 不正アクセスによるSpeeCAN RAIDEN停止",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57112.html",
@@ -12,54 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57111.html",
    "date": "2026-12-20T23:05:15+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "大阪ガスのシステムに不正アクセス、一部のサービスを停止",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57110.html",
-   "date": "2026-12-20T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "スカラコミュニケーションズ提供のアンケートフォームシステム「i-entry」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57109.html",
-   "date": "2026-12-20T23:05:10+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ECサイト「PAL CLOSET」に不正アクセス、約960万件の会員情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57108.html",
-   "date": "2026-12-20T23:05:08+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "チケット販売サービス「カンフェティ」に不正アクセス、全会員の情報流出の可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57107.html",
-   "date": "2026-12-20T23:05:05+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "チャットプラス社へ不正アクセス、エレコムの顧客情報最大約11万件漏えいの可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57106.html",
-   "date": "2026-12-20T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ドコモ「5G SA」3度の障害は「サイバー攻撃ではない」 原因は交換機バグ2件と誤判断",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57102.html",
-   "date": "2026-12-20T23:00:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57100.html",
-   "date": "2026-12-20T23:00:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「コナミスタイル」、登録者や配送先が流出した可能性",
-   "link": "https://www.security-next.com/194414",
-   "date": "2026-12-18T13:58:35+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
