@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-22T06:39:24.221674+00:00",
+ "updated": "2026-12-22T14:57:46.175370+00:00",
  "items": [
+  {
+   "title": "確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀",
+   "link": "https://www.security-next.com/194537",
+   "date": "2026-12-22T14:38:28+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "「NemesIIS」を悪用した攻撃、トレンドマイクロ 法人向けパートナーポータル登録者情報が漏えい",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57125.html",
@@ -53,12 +59,6 @@
    "title": "月額利用料の10％減額を調整 ～ 不正アクセスによるSpeeCAN RAIDEN停止",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57112.html",
    "date": "2026-12-20T23:05:18+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "1Passwordの自動入力メニューから情報漏えいの恐れ メールアドレス保護には設定変更が必要",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/21/57111.html",
-   "date": "2026-12-20T23:05:15+00:00",
    "source": "ScanNetSecurity"
   }
  ]
