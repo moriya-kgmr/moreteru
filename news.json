@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T16:34:27.997901+00:00",
+ "updated": "2026-12-23T21:55:28.601194+00:00",
  "items": [
+  {
+   "title": "複数システムが侵害、個人情報流出 - ユナイテッドアローズ",
+   "link": "https://www.security-next.com/194600",
+   "date": "2026-12-23T14:12:29+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "「NHK ONE」に不正アクセス - 第三者によるPW再設定も",
    "link": "https://www.security-next.com/194595",
    "date": "2026-12-23T10:51:45+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大",
+   "link": "https://www.security-next.com/193765",
+   "date": "2026-12-23T10:45:28+00:00",
    "source": "Security NEXT"
   },
   {
@@ -47,18 +59,6 @@
    "title": "学研グループ共通会員IDサービス「Gakken ID」に不正アクセス、最大 262万5,279件の利用者情報が漏えい",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html",
    "date": "2026-12-22T23:05:12+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "プレイド提供の「KARTE」への不正アクセス、楽天証券の一部顧客の情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57134.html",
-   "date": "2026-12-22T23:05:09+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "テレビ朝日の社内業務システムに不正アクセス、個人情報が漏えいした可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57133.html",
-   "date": "2026-12-22T23:05:08+00:00",
    "source": "ScanNetSecurity"
   }
  ]
