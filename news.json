@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-22T20:50:06.282872+00:00",
+ "updated": "2026-12-23T01:20:59.415248+00:00",
  "items": [
   {
-   "title": "確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀",
-   "link": "https://www.security-next.com/194537",
-   "date": "2026-12-22T14:38:28+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「全国書店ネットワークe-hon」、会員情報流出の可能性",
-   "link": "https://www.security-next.com/194548",
-   "date": "2026-12-22T14:07:45+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "マンション管理向け振込承認サービスで情報流出か - りそな銀",
-   "link": "https://www.security-next.com/194336",
-   "date": "2026-12-22T13:59:46+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "防犯グッズの通販サイトに不正アクセス - 顧客情報流出の可能性",
-   "link": "https://www.security-next.com/194418",
-   "date": "2026-12-22T11:47:22+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「NemesIIS」を悪用した攻撃、トレンドマイクロ 法人向けパートナーポータル登録者情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57125.html",
-   "date": "2026-12-21T23:05:21+00:00",
+   "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html",
+   "date": "2026-12-22T23:05:20+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "東建コーポレーションにランサムウェア攻撃、決算発表を延期",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57124.html",
-   "date": "2026-12-21T23:05:19+00:00",
+   "title": "カインズ会員情報、最大175万件が漏えいの恐れ 退会者13万件と非会員EC利用者も対象",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
+   "date": "2026-12-22T23:05:19+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "JETRO「お客様情報の登録・確認・変更ページ」不正アクセス、16,215人分の個人情報を不正閲覧した形跡",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57123.html",
-   "date": "2026-12-21T23:05:17+00:00",
+   "title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html",
+   "date": "2026-12-22T23:05:18+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "カカクコムの開発・検証環境に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html",
-   "date": "2026-12-21T23:05:13+00:00",
+   "title": "ノジマ、最大約1,848万件の会員情報漏えいを公表 氏名やカード情報、パスワードは含まず",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57139.html",
+   "date": "2026-12-22T23:05:16+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "アフィリエイトサービス「afb」に不正アクセス、トラッキングや成果計測等の主要機能への影響は確認されず",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57121.html",
-   "date": "2026-12-21T23:05:08+00:00",
+   "title": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57138.html",
+   "date": "2026-12-22T23:05:15+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "新潟県運営の婚活マッチングシステム「ハートマッチにいがた」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/22/57120.html",
-   "date": "2026-12-21T23:05:05+00:00",
+   "title": "パーク24株式会社代表取締役社長CEOが会長に異動 不正アクセス経営責任踏まえて",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57137.html",
+   "date": "2026-12-22T23:05:14+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "プレミアムバンダイ委託先への不正アクセスで最大4万1,807人分の情報漏えい、氏名やカード番号は対象外",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57136.html",
+   "date": "2026-12-22T23:05:14+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "学研グループ共通会員IDサービス「Gakken ID」に不正アクセス、最大 262万5,279件の利用者情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html",
+   "date": "2026-12-22T23:05:12+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "プレイド提供の「KARTE」への不正アクセス、楽天証券の一部顧客の情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57134.html",
+   "date": "2026-12-22T23:05:09+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "テレビ朝日の社内業務システムに不正アクセス、個人情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57133.html",
+   "date": "2026-12-22T23:05:08+00:00",
    "source": "ScanNetSecurity"
   }
  ]
