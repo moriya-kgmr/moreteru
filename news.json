@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T08:44:01.270378+00:00",
+ "updated": "2026-12-23T16:34:27.997901+00:00",
  "items": [
+  {
+   "title": "「NHK ONE」に不正アクセス - 第三者によるPW再設定も",
+   "link": "https://www.security-next.com/194595",
+   "date": "2026-12-23T10:51:45+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html",
    "date": "2026-12-22T23:05:20+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "カインズ会員情報、最大175万件が漏えいの恐れ 退会者13万件と非会員EC利用者も対象",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
-   "date": "2026-12-22T23:05:19+00:00",
    "source": "ScanNetSecurity"
   },
   {
