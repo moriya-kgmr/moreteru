@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T02:34:47.650003+00:00",
+ "updated": "2026-12-24T10:14:14.582176+00:00",
  "items": [
+  {
+   "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社",
+   "link": "https://www.security-next.com/194602",
+   "date": "2026-12-24T08:01:42+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響",
+   "link": "https://www.security-next.com/194656",
+   "date": "2026-12-24T02:38:26+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html",
@@ -48,18 +60,6 @@
    "link": "https://www.security-next.com/193765",
    "date": "2026-12-23T10:45:28+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html",
-   "date": "2026-12-22T23:05:20+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html",
-   "date": "2026-12-22T23:05:18+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
