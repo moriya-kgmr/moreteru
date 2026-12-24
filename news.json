@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T10:14:14.582176+00:00",
+ "updated": "2026-12-24T17:16:01.189162+00:00",
  "items": [
+  {
+   "title": "グループ共通のIDサービスに不正アクセス - 学研HD",
+   "link": "https://www.security-next.com/194699",
+   "date": "2026-12-24T13:12:40+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ",
+   "link": "https://www.security-next.com/194651",
+   "date": "2026-12-24T12:55:31+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "ファンケルの通販サイト、個人情報が流出",
+   "link": "https://www.security-next.com/194539",
+   "date": "2026-12-24T12:44:00+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "アイリスオーヤマ通販サイト、侵害原因はレビュー機能の脆弱性",
+   "link": "https://www.security-next.com/194687",
+   "date": "2026-12-24T12:40:43+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社",
    "link": "https://www.security-next.com/194602",
@@ -36,30 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
    "date": "2026-12-23T23:05:06+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "カインズ、会員管理システムにも不正アクセス 38万件超が漏えいか",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57152.html",
-   "date": "2026-12-23T23:05:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "複数システムが侵害、個人情報流出 - ユナイテッドアローズ",
-   "link": "https://www.security-next.com/194600",
-   "date": "2026-12-23T14:12:29+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「NHK ONE」に不正アクセス - 第三者によるPW再設定も",
-   "link": "https://www.security-next.com/194595",
-   "date": "2026-12-23T10:51:45+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大",
-   "link": "https://www.security-next.com/193765",
-   "date": "2026-12-23T10:45:28+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
