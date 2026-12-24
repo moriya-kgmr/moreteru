@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-23T21:55:28.601194+00:00",
+ "updated": "2026-12-24T02:34:47.650003+00:00",
  "items": [
+  {
+   "title": "エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html",
+   "date": "2026-12-23T23:10:03+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html",
+   "date": "2026-12-23T23:05:12+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "昭和女子大学がランサムウェア被害、公式HPやメールは復旧し教育活動を継続",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html",
+   "date": "2026-12-23T23:05:09+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "Aoba-BBTに不正アクセスで顧客・従業員情報流出、グループ英会話サービスにも侵入",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
+   "date": "2026-12-23T23:05:06+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "カインズ、会員管理システムにも不正アクセス 38万件超が漏えいか",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57152.html",
+   "date": "2026-12-23T23:05:03+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "複数システムが侵害、個人情報流出 - ユナイテッドアローズ",
    "link": "https://www.security-next.com/194600",
@@ -29,36 +59,6 @@
    "title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html",
    "date": "2026-12-22T23:05:18+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ノジマ、最大約1,848万件の会員情報漏えいを公表 氏名やカード情報、パスワードは含まず",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57139.html",
-   "date": "2026-12-22T23:05:16+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57138.html",
-   "date": "2026-12-22T23:05:15+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "パーク24株式会社代表取締役社長CEOが会長に異動 不正アクセス経営責任踏まえて",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57137.html",
-   "date": "2026-12-22T23:05:14+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "プレミアムバンダイ委託先への不正アクセスで最大4万1,807人分の情報漏えい、氏名やカード番号は対象外",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57136.html",
-   "date": "2026-12-22T23:05:14+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "学研グループ共通会員IDサービス「Gakken ID」に不正アクセス、最大 262万5,279件の利用者情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html",
-   "date": "2026-12-22T23:05:12+00:00",
    "source": "ScanNetSecurity"
   }
  ]
