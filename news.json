@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25T02:31:38.471313+00:00",
+ "updated": "2026-12-25T10:23:46.522077+00:00",
  "items": [
+  {
+   "title": "業務システムから取引先の個人情報が流出 - B.LEAGUE",
+   "link": "https://www.security-next.com/194719",
+   "date": "2026-12-25T08:24:11+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html",
+   "date": "2026-12-25T06:20:03+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+   "link": "https://www.security-next.com/194711",
+   "date": "2026-12-25T01:50:31+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html",
@@ -41,24 +59,6 @@
    "title": "2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html",
    "date": "2026-12-24T23:05:13+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html",
-   "date": "2026-12-24T23:05:11+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "印影データ漏えいの事実は確認されず ～「ハンコヤドットコム」に不正アクセス 8,220件のカード情報が漏えい",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html",
-   "date": "2026-12-24T23:05:07+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "「Just MyShop」に不正アクセス、最大148万5,216件の会員情報が閲覧可能な状態に",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html",
-   "date": "2026-12-24T23:05:05+00:00",
    "source": "ScanNetSecurity"
   }
  ]
