@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-24T21:59:54.230999+00:00",
+ "updated": "2026-12-25T02:31:38.471313+00:00",
  "items": [
   {
-   "title": "グループ共通のIDサービスに不正アクセス - 学研HD",
-   "link": "https://www.security-next.com/194699",
-   "date": "2026-12-24T13:12:40+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ",
-   "link": "https://www.security-next.com/194651",
-   "date": "2026-12-24T12:55:31+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "ファンケルの通販サイト、個人情報が流出",
-   "link": "https://www.security-next.com/194539",
-   "date": "2026-12-24T12:44:00+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "アイリスオーヤマ通販サイト、侵害原因はレビュー機能の脆弱性",
-   "link": "https://www.security-next.com/194687",
-   "date": "2026-12-24T12:40:43+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社",
-   "link": "https://www.security-next.com/194602",
-   "date": "2026-12-24T08:01:42+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響",
-   "link": "https://www.security-next.com/194656",
-   "date": "2026-12-24T02:38:26+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html",
-   "date": "2026-12-23T23:10:03+00:00",
+   "title": "今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html",
+   "date": "2026-12-24T23:15:03+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html",
-   "date": "2026-12-23T23:05:12+00:00",
+   "title": "法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
+   "date": "2026-12-24T23:05:26+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "昭和女子大学がランサムウェア被害、公式HPやメールは復旧し教育活動を継続",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html",
-   "date": "2026-12-23T23:05:09+00:00",
+   "title": "Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html",
+   "date": "2026-12-24T23:05:24+00:00",
    "source": "ScanNetSecurity"
   },
   {
-   "title": "Aoba-BBTに不正アクセスで顧客・従業員情報流出、グループ英会話サービスにも侵入",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
-   "date": "2026-12-23T23:05:06+00:00",
+   "title": "コロプラの業務用端末に不正アクセス、「ジョーシス」で窃取された認証情報が用いられる",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
+   "date": "2026-12-24T23:05:21+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "マイナポイント第2弾事務局に不正アクセス、個人情報漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57166.html",
+   "date": "2026-12-24T23:05:19+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "電算システムが運用する決済ゲートウェイサーバに不正アクセス、セキュリティ設定不備",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57165.html",
+   "date": "2026-12-24T23:05:15+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html",
+   "date": "2026-12-24T23:05:13+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html",
+   "date": "2026-12-24T23:05:11+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "印影データ漏えいの事実は確認されず ～「ハンコヤドットコム」に不正アクセス 8,220件のカード情報が漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html",
+   "date": "2026-12-24T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「Just MyShop」に不正アクセス、最大148万5,216件の会員情報が閲覧可能な状態に",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html",
+   "date": "2026-12-24T23:05:05+00:00",
    "source": "ScanNetSecurity"
   }
  ]
