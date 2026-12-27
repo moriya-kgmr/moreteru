@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27T19:42:15.480498+00:00",
+ "updated": "2026-12-27T23:48:00.248785+00:00",
  "items": [
+  {
+   "title": "「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html",
+   "date": "2026-12-27T23:05:17+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "チューリッヒ生命、顧客や募集人の情報最大150万件が漏えい 口座や健康情報は含まず",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57179.html",
+   "date": "2026-12-27T23:05:16+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "ベネッセ、不正アクセス検知で「進研ゼミ」含む全デジタルサービスを停止",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html",
+   "date": "2026-12-27T23:05:15+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "エン開発環境に不正アクセス、今後は本番環境のデータを使用しない運用を徹底",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57177.html",
+   "date": "2026-12-27T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "エキスパートが過去に提供していた「旧チャプロ」に不正アクセス、APIキーの不正利用と利用料金が発生",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html",
+   "date": "2026-12-27T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "伊藤忠テクノソリューションズ提供のクラウドサービス「StageCrew」に不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html",
+   "date": "2026-12-27T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス",
    "link": "https://www.security-next.com/194597",
@@ -24,42 +60,6 @@
    "link": "https://www.security-next.com/194653",
    "date": "2026-12-25T11:23:51+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "生徒の個人情報含む私物USBメモリを紛失 - 周南市",
-   "link": "https://www.security-next.com/194287",
-   "date": "2026-12-25T09:35:28+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "業務システムから取引先の個人情報が流出 - B.LEAGUE",
-   "link": "https://www.security-next.com/194719",
-   "date": "2026-12-25T08:24:11+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html",
-   "date": "2026-12-25T06:20:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
-   "link": "https://www.security-next.com/194711",
-   "date": "2026-12-25T01:50:31+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html",
-   "date": "2026-12-24T23:15:03+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
-   "date": "2026-12-24T23:05:26+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
