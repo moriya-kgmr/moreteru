@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T06:16:33.342860+00:00",
+ "updated": "2026-12-28T16:46:11.039768+00:00",
  "items": [
+  {
+   "title": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
+   "link": "https://www.security-next.com/194806",
+   "date": "2026-12-28T12:36:48+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ",
+   "link": "https://www.security-next.com/194344",
+   "date": "2026-12-28T12:20:01+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用",
+   "link": "https://www.security-next.com/194466",
+   "date": "2026-12-28T10:40:31+00:00",
+   "source": "Security NEXT"
+  },
+  {
+   "title": "コンタクトレンズ関連の複数システムで侵害 - メニコン",
+   "link": "https://www.security-next.com/194463",
+   "date": "2026-12-28T08:27:01+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "クレカ情報流出時の対応ガイド - 初動の証拠保全を重視",
    "link": "https://www.security-next.com/194777",
@@ -36,30 +60,6 @@
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html",
    "date": "2026-12-27T23:05:05+00:00",
    "source": "ScanNetSecurity"
-  },
-  {
-   "title": "伊藤忠テクノソリューションズ提供のクラウドサービス「StageCrew」に不正アクセス",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html",
-   "date": "2026-12-27T23:05:02+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス",
-   "link": "https://www.security-next.com/194597",
-   "date": "2026-12-25T14:40:21+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "通販システムで個人情報が流出 - アニメイト",
-   "link": "https://www.security-next.com/194060",
-   "date": "2026-12-25T13:21:25+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス",
-   "link": "https://www.security-next.com/194269",
-   "date": "2026-12-25T11:43:20+00:00",
-   "source": "Security NEXT"
   }
  ]
 }
