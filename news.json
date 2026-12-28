@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-27T23:48:00.248785+00:00",
+ "updated": "2026-12-28T06:16:33.342860+00:00",
  "items": [
+  {
+   "title": "クレカ情報流出時の対応ガイド - 初動の証拠保全を重視",
+   "link": "https://www.security-next.com/194777",
+   "date": "2026-12-28T02:41:22+00:00",
+   "source": "Security NEXT"
+  },
   {
    "title": "「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可",
    "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html",
@@ -53,12 +59,6 @@
    "title": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス",
    "link": "https://www.security-next.com/194269",
    "date": "2026-12-25T11:43:20+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "PCショップの顧客情報が流出した可能性 - サードウェーブ",
-   "link": "https://www.security-next.com/194653",
-   "date": "2026-12-25T11:23:51+00:00",
    "source": "Security NEXT"
   }
  ]
