@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28T16:46:11.039768+00:00",
+ "updated": "2026-12-29T01:04:12.897914+00:00",
  "items": [
+  {
+   "title": "中小企業のサイバー攻撃対策を支援するIPアドレスリスト「SURFPOINT-Global Risk Lists」無償公開",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/29/57192.html",
+   "date": "2026-12-28T23:10:03+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "日本サッカー協会（JFA）運営の複数のサービスに不正アクセス",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/29/57191.html",
+   "date": "2026-12-28T23:05:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "日本ケンタッキー・フライド・チキン利用のクラウド型データ分析サービスに不正アクセス、アプリ会員情報が漏えいした可能性",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/29/57190.html",
+   "date": "2026-12-28T23:05:05+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html",
+   "date": "2026-12-28T23:05:02+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "「GMOサイバー攻撃ネットde診断 for Webアプリ」に画面遷移を可視化する「クローリングマップ」機能追加",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/29/57184.html",
+   "date": "2026-12-28T23:00:07+00:00",
+   "source": "ScanNetSecurity"
+  },
+  {
+   "title": "漏えいしたID・パスワードやカード番号を検知 ～ TwoFive「PHISHNET/25」情報漏洩検知のお試しキャンペーン",
+   "link": "https://scan.netsecurity.ne.jp/article/2026/12/29/57183.html",
+   "date": "2026-12-28T23:00:03+00:00",
+   "source": "ScanNetSecurity"
+  },
   {
    "title": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
    "link": "https://www.security-next.com/194806",
@@ -24,42 +60,6 @@
    "link": "https://www.security-next.com/194463",
    "date": "2026-12-28T08:27:01+00:00",
    "source": "Security NEXT"
-  },
-  {
-   "title": "クレカ情報流出時の対応ガイド - 初動の証拠保全を重視",
-   "link": "https://www.security-next.com/194777",
-   "date": "2026-12-28T02:41:22+00:00",
-   "source": "Security NEXT"
-  },
-  {
-   "title": "「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html",
-   "date": "2026-12-27T23:05:17+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "チューリッヒ生命、顧客や募集人の情報最大150万件が漏えい 口座や健康情報は含まず",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57179.html",
-   "date": "2026-12-27T23:05:16+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "ベネッセ、不正アクセス検知で「進研ゼミ」含む全デジタルサービスを停止",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html",
-   "date": "2026-12-27T23:05:15+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "エン開発環境に不正アクセス、今後は本番環境のデータを使用しない運用を徹底",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57177.html",
-   "date": "2026-12-27T23:05:07+00:00",
-   "source": "ScanNetSecurity"
-  },
-  {
-   "title": "エキスパートが過去に提供していた「旧チャプロ」に不正アクセス、APIキーの不正利用と利用料金が発生",
-   "link": "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html",
-   "date": "2026-12-27T23:05:05+00:00",
-   "source": "ScanNetSecurity"
   }
  ]
 }
